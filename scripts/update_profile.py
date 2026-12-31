@@ -18,6 +18,7 @@ import urllib.parse
 import urllib.request
 
 USER = 'Eduardo-Ferraz'
+FIRST_JOB = datetime.date(2022, 12, 1)
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 THEMES = {
@@ -172,6 +173,9 @@ def main():
     path = ROOT / 'README.md'
     readme = path.read_text(encoding='utf-8')
     readme = replace_block(readme, 'activity', picture)
+    years = f'{(last - FIRST_JOB).days // 365.25:.0f} years'
+    readme = replace_block(readme, 'years', years)
+    readme = replace_block(readme, 'years-text', years)
     readme = replace_block(readme, 'count', f'**{accepted} accepted, {review} under review.**')
     readme = replace_block(readme, 'cards', '\n' + cards(data['highlights'], pulls) + '\n')
     readme = replace_block(readme, 'activity-text', f'{alt} By month: {months}. Updated {last:%Y-%m-%d}.')

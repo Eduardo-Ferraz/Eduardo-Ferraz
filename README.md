@@ -1,7 +1,7 @@
 # Hi, I'm Eduardo Ferraz 👋
 
 **I build software people use every day: AI features, backends and mobile apps.**<br>
-Software engineer at Gama Ensino · Computer Science at UFES, Brazil · [LinkedIn](https://www.linkedin.com/in/eduardo-ferraz1)
+<!-- years:start -->4 years<!-- years:end --> of experience · Software engineer at Gama Ensino · Computer Science at UFES, Brazil · [LinkedIn](https://www.linkedin.com/in/eduardo-ferraz1)
 
 <!-- activity:start -->
 <picture>
@@ -61,6 +61,7 @@ Software engineer at Gama Ensino · Computer Science at UFES, Brazil · [LinkedI
 
 - **Name:** Eduardo Capobiango Ferraz
 - **Role:** full stack software engineer at Gama Ensino, an education company, since September 2024
+- **Experience:** <!-- years-text:start -->4 years<!-- years-text:end -->, since December 2022: CT Junior (IT consultant, then Technology Director) and Gama Ensino
 - **Focus:** LLM applications (RAG, model serving, coding agents) on Java, Node.js and Python backends
 - **Education:** B.Sc. in Computer Science, Federal University of Espírito Santo (UFES), expected December 2027
 - **Location:** Vitória, Brazil (UTC−3)
