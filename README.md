@@ -8,7 +8,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/activity-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img alt="12,136 contributions in the last 12 months, on 281 days. 12 open-source contributions accepted, 9 under review." src="assets/activity-light.svg" width="100%">
+  <img alt="12,141 contributions in the last 12 months, on 281 days. 12 open-source contributions accepted, 10 under review." src="assets/activity-light.svg" width="100%">
 </picture>
 <!-- activity:end -->
 
@@ -21,7 +21,7 @@
 </table>
 <!-- cards:end -->
 
-<!-- count:start -->**12 accepted, 9 under review.**<!-- count:end --> Written by AI agents under my direction, as every submission says.
+<!-- count:start -->**12 accepted, 10 under review.**<!-- count:end --> Written by AI agents under my direction, as every submission says.
 
 ## At work
 
@@ -66,7 +66,7 @@
 - **Education:** B.Sc. in Computer Science, Federal University of Espírito Santo (UFES), expected December 2027
 - **Location:** Vitória, Brazil (UTC−3)
 - **Languages:** Portuguese (native), English (fluent)
-- **GitHub activity:** <!-- activity-text:start -->12,136 contributions in the last 12 months, on 281 days. 12 open-source contributions accepted, 9 under review. By month: Jan 2026 382, Feb 2026 241, Mar 2026 250, Apr 2026 143, May 2026 439, Jun 2026 370, Jul 2026 521, Aug 2026 996, Sep 2026 1,134, Oct 2026 990, Nov 2026 1,850, Dec 2026 4,795. Updated 2026-12-31.<!-- activity-text:end -->
+- **GitHub activity:** <!-- activity-text:start -->12,141 contributions in the last 12 months, on 281 days. 12 open-source contributions accepted, 10 under review. By month: Jan 2026 382, Feb 2026 241, Mar 2026 250, Apr 2026 143, May 2026 439, Jun 2026 370, Jul 2026 521, Aug 2026 996, Sep 2026 1,134, Oct 2026 990, Nov 2026 1,850, Dec 2026 4,800. Updated 2026-12-31.<!-- activity-text:end -->
 
 ### Impact at work
 
@@ -100,9 +100,10 @@
 - Forecast a basket in any Brazilian capital. [Tokens4Humanity/pricecast#3](https://github.com/Tokens4Humanity/pricecast/pull/3)
 - Open a shared tax calendar link on the chosen state. [Tokens4Humanity/taxdaq#20](https://github.com/Tokens4Humanity/taxdaq/pull/20)
 
-**Under review (9)**
+**Under review (10)**
 
 - DHIS2, the health information system used by health ministries in more than 75 countries: when a clinic downloads a patient list, a child's age can come out as the word "Improved". [dhis2/dhis2-core#26838](https://github.com/dhis2/dhis2-core/pull/26838)
+- Geowatch: reads the water shutoff notices of a company that serves 11.5 million people in Minas Gerais, with the hour supply is expected back. A step toward showing them on a map. [Tokens4Humanity/geowatch#86](https://github.com/Tokens4Humanity/geowatch/pull/86)
 - PySUS, used to study Brazil's public health records: finds death records from 1979 to 1995 by state. [AlertaDengue/PySUS#401](https://github.com/AlertaDengue/PySUS/pull/401)
 - PySUS: one state's data no longer comes mixed with the whole country's. [AlertaDengue/PySUS#400](https://github.com/AlertaDengue/PySUS/pull/400)
 - Querido Diário, which opens official gazettes so residents can follow what city hall decides: recovers 140 missing editions from Vitória. [okfn-brasil/querido-diario#1624](https://github.com/okfn-brasil/querido-diario/pull/1624)
