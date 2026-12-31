@@ -8,7 +8,7 @@ Software engineer at Gama Ensino · Computer Science at UFES, Brazil · [LinkedI
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/activity-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img alt="12,129 contributions in the last 12 months, on 281 days. 11 open-source contributions accepted, 10 under review." src="assets/activity-light.svg" width="100%">
+  <img alt="12,131 contributions in the last 12 months, on 281 days. 11 open-source contributions accepted, 10 under review." src="assets/activity-light.svg" width="100%">
 </picture>
 <!-- activity:end -->
 
@@ -65,7 +65,7 @@ Software engineer at Gama Ensino · Computer Science at UFES, Brazil · [LinkedI
 - **Education:** B.Sc. in Computer Science, Federal University of Espírito Santo (UFES), expected December 2027
 - **Location:** Vitória, Brazil (UTC−3)
 - **Languages:** Portuguese (native), English (fluent)
-- **GitHub activity:** <!-- activity-text:start -->12,129 contributions in the last 12 months, on 281 days. 11 open-source contributions accepted, 10 under review. By month: Jan 2026 382, Feb 2026 241, Mar 2026 250, Apr 2026 143, May 2026 439, Jun 2026 370, Jul 2026 521, Aug 2026 996, Sep 2026 1,134, Oct 2026 990, Nov 2026 1,850, Dec 2026 4,788. Updated 2026-12-31.<!-- activity-text:end -->
+- **GitHub activity:** <!-- activity-text:start -->12,131 contributions in the last 12 months, on 281 days. 11 open-source contributions accepted, 10 under review. By month: Jan 2026 382, Feb 2026 241, Mar 2026 250, Apr 2026 143, May 2026 439, Jun 2026 370, Jul 2026 521, Aug 2026 996, Sep 2026 1,134, Oct 2026 990, Nov 2026 1,850, Dec 2026 4,790. Updated 2026-12-31.<!-- activity-text:end -->
 
 ### Impact at work
 
