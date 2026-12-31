@@ -1,9 +1,9 @@
 name: Update profile
 
-# Reads the public numbers once a day and redraws the README. See scripts/update_profile.py.
+# Reads the public numbers four times a day and redraws the README. See scripts/update_profile.py.
 on:
   schedule:
-    - cron: '23 9 * * *'
+    - cron: '23 3,9,15,21 * * *'
   workflow_dispatch:
   push:
     branches: [main]

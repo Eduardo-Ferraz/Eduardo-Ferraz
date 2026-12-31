@@ -1,4 +1,4 @@
-"""Keeps the numbers of the profile README up to date. Runs every day (.github/workflows/update-profile.yml).
+"""Keeps the numbers of the profile README up to date. Runs four times a day (.github/workflows/update-profile.yml).
 
     python scripts/update_profile.py
 
