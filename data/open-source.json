@@ -1,0 +1,17 @@
+{
+  "not_counted": ["Eduardo-Ferraz", "CT-junior", "guxtaavo"],
+  "highlights": [
+    {"pr": "Tokens4Humanity/geowatch#76", "card": "💧 Water", "short": "People in 4,681 Brazilian cities can see how much of their water is lost.", "long": "Geowatch: 4,681 Brazilian cities can look up how much of their water is lost. In Vitória, 38 of every 100 liters."},
+    {"pr": "Tokens4Humanity/geowatch#67", "card": "🌊 Floods", "short": "Flood and storm alerts used to vanish in 12 hours. Now a community can look back at them.", "long": "Geowatch: civil-defense alerts leave the public feed about 12 hours after they are sent. An archive now keeps them, so a community can check what it was warned about, and when."},
+    {"pr": "Tokens4Humanity/pricecast#5", "card": "🍅 Food", "short": "Do shoppers pay less when tomatoes get cheaper at the wholesale market? Mostly, yes.", "long": "Pricecast: when tomatoes get 10% cheaper at the wholesale market, shop prices fall about 7% within four months."},
+    {"pr": "dhis2/dhis2-core#26838", "card": "🏥 Health", "short": "Patient lists that download correctly, in a system health ministries use in 75+ countries.", "long": "DHIS2, the health information system used by health ministries in more than 75 countries: when a clinic downloads a patient list, a child's age can come out as the word \"Improved\"."},
+    {"pr": "Tokens4Humanity/geowatch#64", "long": "Geowatch: a Brazilian city shows the day of its last E. coli test in drinking water, how many samples failed, and how often a later test at the same place came back clean."},
+    {"pr": "Tokens4Humanity/taxdaq#11", "long": "TAXDAQ: the calendar of how many days a year you work to pay taxes answers for Espírito Santo too, not only for São Paulo."},
+    {"pr": "Tokens4Humanity/taxdaq#29", "long": "TAXDAQ: can public records warn a community, months ahead, that its new school will be late? Often, yes."},
+    {"pr": "AlertaDengue/PySUS#401", "long": "PySUS, used to study Brazil's public health records: finds death records from 1979 to 1995 by state."},
+    {"pr": "AlertaDengue/PySUS#400", "long": "PySUS: one state's data no longer comes mixed with the whole country's."},
+    {"pr": "okfn-brasil/querido-diario#1624", "long": "Querido Diário, which opens official gazettes so residents can follow what city hall decides: recovers 140 missing editions from Vitória."},
+    {"pr": "okfn-brasil/querido-diario#1625", "long": "Querido Diário: adds a gazette shared by dozens of towns in Espírito Santo."},
+    {"pr": "pyronear/pyro-engine#517", "long": "Pyronear, cameras that look for wildfire smoke: they start and keep watching even when the alert server is down."}
+  ]
+}
