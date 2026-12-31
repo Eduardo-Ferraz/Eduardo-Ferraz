@@ -18,6 +18,33 @@ Full stack engineer at Gama Ensino · Computer Science student at the Federal Un
 | **0** | critical vulnerabilities left after penetration-test-driven security hardening |
 | **12** | developers led as Technology Director at CT Junior, a junior enterprise at UFES, with **100%** of deliveries on time |
 
+## Open source: public data people can actually use
+
+Water, health, floods, food prices and what city hall decides: the data is public, but most people cannot read it. I pick
+problems where fixing the data helps someone decide something. **Ten contributions accepted in December 2026, eleven under
+review.** AI agents write them under my direction, and every submission says so.
+
+**Accepted**
+
+| The question someone has | What changed |
+|---|---|
+| **Is my tap water being tested?** | On [Geowatch](https://geowatch.cc), a Brazilian city now shows the day of its last *E. coli* test, how many samples failed, and how often a later test at the same place came back clean ([#64](https://github.com/Tokens4Humanity/geowatch/pull/64)) |
+| **How much of our water is lost?** | 4,681 Brazilian cities can now look it up. In Vitória, 38 of every 100 liters ([#76](https://github.com/Tokens4Humanity/geowatch/pull/76)) |
+| **What were we told before the flood?** | Civil-defense alerts leave the public feed about 12 hours after they are sent. An archive now keeps them, so a community can look back at what it was warned about, and when ([#67](https://github.com/Tokens4Humanity/geowatch/pull/67)) |
+| **When food gets cheaper at the wholesale market, do I pay less?** | For tomatoes, mostly yes: a 10% drop there comes with a drop of about 7% in the shops within four months ([#5](https://github.com/Tokens4Humanity/pricecast/pull/5)) |
+| **How many days a year do I work to pay taxes?** | The calendar on TAXDAQ now answers for Espírito Santo too, not only for São Paulo ([#11](https://github.com/Tokens4Humanity/taxdaq/pull/11)) |
+
+**Under review: what each one fixes**
+
+- **[DHIS2](https://dhis2.org/press/)**, the health information system used by health ministries in more than 75 countries: when a clinic downloads a patient list,
+  a child's age can come out as the word "Improved" ([#26838](https://github.com/dhis2/dhis2-core/pull/26838)).
+- **PySUS**, which researchers use to study Brazil's public health records: death records from 1979 to 1995 cannot be found by state
+  ([#401](https://github.com/AlertaDengue/PySUS/pull/401)), and one state's data comes mixed with the whole country's ([#400](https://github.com/AlertaDengue/PySUS/pull/400)).
+- **Querido Diário**, which opens official gazettes so residents can follow what city hall decides: 140 editions from Vitória are missing
+  ([#1624](https://github.com/okfn-brasil/querido-diario/pull/1624)), and so is a gazette shared by dozens of towns ([#1625](https://github.com/okfn-brasil/querido-diario/pull/1625)).
+- **Pyronear**, cameras that look for wildfire smoke: they cannot start watching when the alert server is down ([#517](https://github.com/pyronear/pyro-engine/pull/517)).
+- **TAXDAQ**: can public records warn a community, months ahead, that its new school will be late? Often, yes ([#29](https://github.com/Tokens4Humanity/taxdaq/pull/29)).
+
 ## What I build
 
 **LLM features in production.** At Gama Ensino, an education company, I build the platform's AI features:
@@ -48,7 +75,7 @@ monolith-to-microservices migration, dynamic JPA Specification filters, and secu
 - **Backend:** Java, Spring Boot, JPA, Node.js, TypeScript, Python, FastAPI, REST APIs
 - **Mobile:** Kotlin with Jetpack Compose, Swift with SwiftUI
 - **Data and cloud:** PostgreSQL, AWS (Lambda, EventBridge), Docker, Terraform, CI/CD
-- **Quality and security:** JUnit, Mockito, Cypress, penetration-test-driven hardening
+- **Quality and security:** JUnit, Mockito, Cypress, penetration-test-driven hardening, per-user access checks with tests
 
 ## Projects
 
@@ -60,39 +87,30 @@ monolith-to-microservices migration, dynamic JPA Specification filters, and secu
 | [multithreaded-mini-kernel](https://github.com/Eduardo-Ferraz/multithreaded-mini-kernel) | Mini-kernel that schedules processes with pthreads: FCFS, Round Robin and preemptive priority, on one or two CPUs. Pair project. | C, pthreads |
 | [happy-paws-go](https://github.com/Eduardo-Ferraz/happy-paws-go) | Clickable prototype of a dog-walking marketplace, generated with Lovable from Software Engineering requirements and refined by the team. **[Live demo](https://happypawss.lovable.app)** | React, Vite, TypeScript |
 
-## 💻 My Tech Stack
+## Tech stack
 
-<table>
-  <tr>
-    <!-- Backend -->
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" title="Spring" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" /></td>
-    <!-- Database -->
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" /></td>
-    <!-- Cloud -->
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" /></td>
-    <!-- APIs, DevOps & Tools -->
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" title="Postman" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" alt="GitHub" title="GitHub" /></td>
-    <!-- Core Languages -->
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" alt="JavaScript" title="JavaScript" /></td>
-    <!-- Frontend -->
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular" title="Angular" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ionic/ionic-original.svg" alt="Ionic" title="Ionic" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" /></td>
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" /></td>
-    <!-- Testing -->
-    <td><img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cypressio/cypressio-original.svg" alt="Cypress" title="Cypress" /></td>
-  </tr>
-</table>
+<p>
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" title="Spring" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" title="Postman" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" alt="GitHub" title="GitHub" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" alt="JavaScript" title="JavaScript" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular" title="Angular" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ionic/ionic-original.svg" alt="Ionic" title="Ionic" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" />
+  <img width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cypressio/cypressio-original.svg" alt="Cypress" title="Cypress" />
+</p>
 
 ## Contact
 
