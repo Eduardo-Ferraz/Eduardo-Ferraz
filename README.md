@@ -8,7 +8,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/activity-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img alt="12,518 contributions in the last 12 months, on 282 days. 13 open-source contributions accepted, 9 under review." src="assets/activity-light.svg" width="100%">
+  <img alt="12,628 contributions in the last 12 months, on 282 days. 13 open-source contributions accepted, 9 under review." src="assets/activity-light.svg" width="100%">
 </picture>
 <!-- activity:end -->
 
@@ -66,7 +66,7 @@
 - **Education:** B.Sc. in Computer Science, Federal University of Espírito Santo (UFES), expected December 2027
 - **Location:** Vitória, Brazil (UTC−3)
 - **Languages:** Portuguese (native), English (fluent)
-- **GitHub activity:** <!-- activity-text:start -->12,518 contributions in the last 12 months, on 282 days. 13 open-source contributions accepted, 9 under review. By month: Feb 2026 241, Mar 2026 250, Apr 2026 143, May 2026 439, Jun 2026 370, Jul 2026 521, Aug 2026 996, Sep 2026 1,134, Oct 2026 990, Nov 2026 1,850, Dec 2026 5,172, Jan 2027 5. Updated 2027-01-01.<!-- activity-text:end -->
+- **GitHub activity:** <!-- activity-text:start -->12,628 contributions in the last 12 months, on 282 days. 13 open-source contributions accepted, 9 under review. By month: Feb 2026 241, Mar 2026 250, Apr 2026 143, May 2026 439, Jun 2026 370, Jul 2026 521, Aug 2026 996, Sep 2026 1,134, Oct 2026 990, Nov 2026 1,850, Dec 2026 5,247, Jan 2027 40. Updated 2027-01-01.<!-- activity-text:end -->
 
 ### Impact at work
 
